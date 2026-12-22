@@ -3,13 +3,13 @@
 The following are some global research internship positions:
 # -------- International Internships --------
 
-### 1. [MITACS Gloablink](https://www.mitacs.ca/en/programs/globalink/globalink-research-internship), for research positions in Canada.
+### 1. [MITACS Globalink](https://www.mitacs.ca/en/programs/globalink/globalink-research-internship), for research positions in Canada.
    #### Eligibility : CGPA>8 
    * Weekly stipend: 200 CAD(12*200 = 2400 CAD) (12 weeks) 
    * Air fare: 1500 CAD
    * Visa: 155 CAD + Health Insurance
    * Accommodation: 30 Daily (30*84 = 2520)
-  ####  *** Notice: If you got selected for Mitacs Globlink Insternship, you will be directly Eligible for Globalink Graduate Fellowship for        Masters in Canada 
+  ####  *** Notice: If you got selected for Mitacs Globalink Internship, you will be directly Eligible for Globalink Graduate Fellowship for        Masters in Canada 
    #### Deadline: 18 September
 
 ### 2. [DAAD Wise Scholarship](https://www.daad.de/deutschland/stipendium/datenbank/en/15342-you-are-interested-in-a-daad-scholarship/), for research positions in Germany
@@ -25,14 +25,13 @@ The following are some global research internship positions:
   #### Deadline: 15 December
   
 ### 4. [Max Planck Institute for Software Systems](https://www.cis.mpg.de/internships/)
-* Only For circuital branch students and mosty for computer science student
-* Remotely can be done as well in case of COVID19 travel restriction.
+* Mostly for Computer Science and circuital branch students
 #### Deadline: 1 November
 
 ### 5. [EPFL E3 Program](https://actu.epfl.ch/news/apply-to-the-e3-epfl-excellence-in-engineering-pro/)
-* By EPFL University in Switzerland
-* 2nd year students can also apply for internship
-  #### Deadline: 1st December
+* By EPFL University in Switzerland (open to Bachelor's and Master's students)
+* Living stipend (approx. CHF 1,800+/month) and travel reimbursement on request
+  #### Deadline: 1 November (for Summer 2027 cycle)
   
 ### 6. [IPAM UCLA, RIPS Program](http://www.ipam.ucla.edu/programs/student-research-programs/)
 * To do research in USA industries along with UCLA Maths Department 
@@ -46,10 +45,12 @@ The following are some global research internship positions:
 * Best Internship for students whose interest in the field of control system and robotics
   #### Deadline: 15 January
 
-### 9. [KAUST Summer Internship](http://spike.unist.ac.kr/main/main.php)
-* Summer Program for Internship in Saudi Arabia
-#### Eligibility : CGPA>=8
-#### Applications accepted year-round.
+### 9. [KAUST Visiting Student Research Program (VSRP)](https://admissions.kaust.edu.sa/study/internships)
+* Fully funded 2–6 month research internship in Saudi Arabia (open to 3rd/4th-year Bachelor's, Master's students, and recent graduates within 1 year of graduation)
+* Stipend: USD $1,000/month + free private bedroom/bathroom + return airfare + visa + health insurance
+* No application fee; English test score can be submitted after acceptance
+#### Eligibility: GPA >= 3.5/4.0 (or equivalent)
+#### Applications accepted year-round (rolling).
 
 ### 10. [Hybrid NanoTechnology, New York University](https://engineering.nyu.edu/research/student-research/undergraduate-summer-research-program)
 #### *** Only For Female Students 
@@ -63,23 +64,25 @@ The following are some global research internship positions:
 * Organized by RWTH Aachen
 #### Deadline: January 15
 
-### 13. [University of Tokyo Amgem Program](http://www.amgenscholars.com/japan-program), Agmen Scholarship Japan
-* Best for Biotechnology and Life Science students
-* STIPEND:  250,000 JPY
-####  Deadline: 2nd February
+### 13. [University of Tokyo Amgen Scholars Program](https://www.u-tokyo.ac.jp/en/prospective-students/amgen_scholars.html), Japan
+* Undergraduate students only (Biotechnology, Life Sciences & related fields)
+* Stipend: JPY 280,000 + airfare and housing
+#### Deadline: 1 February
 
-### 14. [University of Kyoto Amgem Program](https://www.kyoto-u.ac.jp/en/education-campus/events_news/office/kyoiku-suishin-gakusei-shien/kokusai-kyoiku-koryu/news/2019/200203_1.html)
-* Best for Biotechnology and Life Science students
-* STIPEND:  180,000 JPY
-####  Deadline: 2nd February
+### 14. [Kyoto University Amgen Scholars Program](https://www.kugd.k.kyoto-u.ac.jp/amgenscholars/), Japan
+* Undergraduate students only (Biotechnology and Life Science fields)
+* Stipend: JPY 180,000 + airfare and housing
+#### Deadline: 1 February
 
 ### 15. [Summer Undergraduate Research fellowship program](https://www.rockefeller.edu/education-and-training/surf/)
-* Organized by Rockfeller Institute
-* Best for BioMedical, BioTechnology and Life Sicence Students
+* Organized by The Rockefeller University
+* Best for Biomedical, Biotechnology and Life Science students
 ####  Deadline : February 1
 
-### 16. [CERN Summer Student Program](https://jobs.smartrecruiters.com/CERN/743999698739073-summer-student-programme-member-and-non-member-states-)
-#### Deadline: January 31
+### 16. [CERN Summer Student Programme](https://careers.cern/)
+* Open to Bachelor's and Master's students (3+ years completed) in Physics, Engineering, Computer Science & Mathematics
+* Daily allowance (~CHF 94/day) + health insurance + lump-sum travel allowance
+#### Deadline: 21 January (2027 cycle)
 
 ### 17. [CERN OpenLab for Computer Science Undergraduates](https://home.cern/news/news/cern/applications-open-2020-cern-openlab-summer-students)
 * Best for students who wants to work in the field of computer science.
@@ -88,13 +91,13 @@ The following are some global research internship positions:
 ### 18.[CERN Technical Student Programme](https://careers.smartrecruiters.com/CERN/tech)
 #### Deadline: 25 March
 
-### 19. [ISternship Summer Student Program](https://phd.pages.ist.ac.at/isternship/), IST Austria
-* Best for Life Science Students
-####  Deadline: 2 February
+### 19. [ISTernship Summer Student Program](https://phd.pages.ist.ac.at/isternship/), ISTA (Austria)
+* Open to STEM Bachelor's and Master's students (note: **paused for the 2026 and 2027 cycles**; check the official ISTA page for future reopening or direct scientific internships)
+#### Deadline: Typically February (paused for 2026–2027)
 
-### 20. [EPFL- Life Science](https://phd.pages.ist.ac.at/isternship/), IST Austria
-* Only for Life Science Students
-* Sipend: 1600 CHF per month
+### 20. [EPFL Summer Research Program (Life Sciences)](https://www.epfl.ch/schools/sv/education/summer-research-program/), EPFL (Switzerland)
+* Only for Life Science students
+* Stipend: CHF 1,600+ per month
 #### Deadline: 31 January
 
 ### 21. [NTHU Summer Internship Program](http://eng-en.site.nthu.edu.tw/p/412-1060-3215.php)
@@ -179,9 +182,10 @@ The following are some global research internship positions:
 * Russian University and Only for ciruital branch student
 #### Deadline : 1st FEBRUARY
 
-### 38. [OIST Research Internship Program, Okinawa Institute of Science and Technology](https://admissions.oist.jp/oist-research-internship-program-description)
-* Mostly for Life science, mechanical. chemical engineering students
-#### Deadline: 15 October
+### 38. [OIST Research Internship Program, Okinawa Institute of Science and Technology](https://www.oist.jp/admissions/research-internship/program-description)
+* Open to Bachelor's (final 2 years), Master's students, and recent graduates across STEM (Physics, Fluid Mechanics, Chemical/Mechanical Engineering, Life Sciences, CS)
+* Round-trip airfare + free furnished housing + JPY 2,400/working day allowance + visa support
+#### Deadlines: 15 April (Fall intake) & 15 October (Spring intake)
 
 ### 39. [SURP, CUHK](http://www.summer.cuhk.edu.hk/surp/)
 #### Deadline: 17 February
@@ -216,10 +220,10 @@ The following are some global research internship positions:
 * Only for Life science/natural science students
 #### Deadline: 3 February
 
-### 47. [DESY Summer School](https://summerstudents.desy.de/)
-* Only for Life science and Physics major students
-* Research at DESY Laboratory in Hamburg or Zeuthen (Berlin)
-#### Deadline: 3 February
+### 47. [DESY Summer Student Programme](https://summerstudents.desy.de/)
+* Physics, related natural sciences, scientific computing, and relevant engineering disciplines (must remain enrolled throughout the programme; graduating Master's students are excluded)
+* Free DESY Hostel accommodation + EUR 28.50/day + partial travel reimbursement (Hamburg or Zeuthen, Germany)
+#### Deadline: 31 January
 
 ### 48. [SITT](http://www2.siit.tu.ac.th/crd/?page_id=420)
 * Research at Sirindhorn International Institute of Technology, Thailand
@@ -249,8 +253,8 @@ The following are some global research internship positions:
 * Stipend: NT $22,000 – NT $36,000 per month
 #### Deadline: 1 March
 
-### 54. [Summer@ICERM](https://itri.applytojob.com/)
-* Organized by Maths Department of Brown Unviersity
+### 54. [Summer@ICERM](https://icerm.brown.edu/summerug/)
+* Organized by ICERM, Brown University
 * Only For Circuital Branch students and Mathematics, Computing and Statistics Major Student
 #### Deadline: 13 February
 
@@ -332,24 +336,39 @@ The following are some global research internship positions:
 * Stipend - £350 per week (8 week programme)
 #### Deadline: 31 January
 
-### 73.[Arizona State University SURI Internship](https://graduate.engineering.asu.edu/suri/)
-* Minimum eligiblity is that student must be in third year or final year of bachelor
+### 73. [Arizona State University SURI Internship](https://graduate.engineering.asu.edu/suri/)
+* Minimum eligibility is that student must be in third year or final year of bachelor
 * Stipend - $5,000 stipend and some living expenses (8 week programme)
 #### Deadline: 1st February
+
+### 74. [NTU Global Connect Fellowship (GCF)](https://www.ntu.edu.sg/education/global-education/global-connect-fellowship), Nanyang Technological University, Singapore
+* Open to final-year Bachelor's and Master's students (graduating in 2027 or 2028) across STEM disciplines
+* Stipend: SGD 5,000 + complimentary on-campus housing (2 months: July – August)
+#### Application Window (2027): 15 January – 15 February
+
+### 75. [HKU Summer Research Programme (SRP)](https://gradsch.hku.hk/), The University of Hong Kong
+* 10-week intensive research programme open to Year 3/4 Bachelor's and Master's students (with 1st-Class Honours / equivalent Bachelor's degree)
+* HK$10,000 completion scholarship + reimbursement of airfare (up to HK$5,000) and university accommodation (up to HK$5,000); pathway to HKU Presidential PhD Scholarship
+#### Application Window (2027): 4 January – 3 February
+
+### 76. [HZDR Summer Student Program](https://www.hzdr.de/db/Cms?pNid=2519), Helmholtz-Zentrum Dresden-Rossendorf, Germany
+* 8-week placement open to enrolled senior Bachelor's and Master's students in natural sciences, engineering (including Fluid Dynamics), life sciences, and CS
+* Free single room + ~EUR 1,440 stipend + local transit + travel reimbursement (up to EUR 600 outside EU)
+#### Deadline (2027): 24 January
 
 
 
 # -------- For Indian Internships (For 2nd Year and 3rd Year) --------
 
 ### 1. [SRPF](https://web-japps.ias.ac.in:8443/fellowship2020/application_instructions.jsp)
-#### This application will help you getting an intenrship in any of the Research Centres, IIT and IISC Banaglore in India.\
+#### This application will help you getting an internship in any of the Research Centres, IITs and IISc Bangalore in India.\
 #### Deadline: 1 November
 
 ### 2. [SPARK](http://spark.iitr.ac.in/), IIT Roorkee
 #### CGPA>8
 #### Deadline: 1 March
 
-### 3. [IIITD Summer Intersnhip](https://www.iiitd.ac.in/placement/internships), IIIT, New Delhi
+### 3. [IIITD Summer Internship](https://www.iiitd.ac.in/placement/internships), IIIT, New Delhi
 #### Deadline: 31 March
 
 ### 4. [IITM - Summer Fellowship Programme, IIT Madras](https://sfp.iitm.ac.in/)
@@ -376,10 +395,10 @@ The following are some global research internship positions:
 ### 9.[IIIT Bangalore](https://www.iiitb.ac.in/summer-internship)
 #### Deadline: 12 April
 
-### 10. [NIT Roukela](https://eapplication.nitrkl.ac.in/internship/)
+### 10. [NIT Rourkela](https://eapplication.nitrkl.ac.in/internship/)
 #### Deadline: 6 May
 
-### 11. [IIT Karagpur Summer Internship](https://cse.iitkgp.ac.in/?summerinterns.html)
+### 11. [IIT Kharagpur Summer Internship](https://cse.iitkgp.ac.in/?summerinterns.html)
 * Only for circuital branch students.
 #### Deadline: 31 March
 
@@ -389,7 +408,7 @@ The following are some global research internship positions:
 ### 13. [Software Engineering Research Center, IIIT Hyderabad.](https://serc.iiit.ac.in/srip/)
 #### Deadline: 2nd May
 
-### 14. [ISRO Intenship](https://www.isro.gov.in/research-and-academia-interface/internships-projects-training)
+### 14. [ISRO Internship](https://www.isro.gov.in/research-and-academia-interface/internships-projects-training)
 #### Deadline: 31 March
 
 ### 15. [CeNSE, IISc Bangalore](http://www.cense.iisc.ac.in/content/summer-program)
@@ -410,7 +429,7 @@ The following are some global research internship positions:
  * Only for circuital students
 #### Deadline: 20 March
  
-### 20. [NITI Ayog](https://niti.gov.in/internship)
+### 20. [NITI Aayog](https://niti.gov.in/internship)
 #### * Best for the aspirants who are aiming for UPSC
 #### Online application link will be open from 1st to 10th of every month
 
@@ -481,7 +500,7 @@ The following are some global research internship positions:
 * Research in the field of Physics, Applied Physics, Astronomy & Astrophysics, Optics/Applied Optics, Laser Physics, Space Physics, Geology, Geophysics, Atmospheric Sciences, Environmental Sciences, Meteorology, Chemistry, Ocean Sciences
 #### Deadline: 25 March
 
-### 39.[National Institute of Industriual Engineering Summer Internship](https://www.nitie.edu/index.php/en/component/content/458?task=view)
+### 39. [National Institute of Industrial Engineering (IIM Mumbai) Summer Internship](https://www.nitie.edu/index.php/en/component/content/458?task=view)
 #### Deadline: 31 March
 
 ### 40. [Indian Institute of Remote Sensing Summer Internship](https://www.iirs.gov.in/externalprojects/internship)
